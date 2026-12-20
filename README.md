@@ -14,7 +14,7 @@ Mid-century modernism for the working desk. A theme for [Raycast](https://raycas
 Follow a link, then choose **Add to Raycast**. Custom themes need Raycast Pro.
 
 <!-- links -->
-| Sibling | Light | Dark |
+| Theme | Light | Dark |
 | --- | --- | --- |
 | Poster | [Add](https://ray.so/themes?author=Knurl&authorUsername=knurl-theme&version=1&name=Knurl%20Poster%20Light&appearance=light&colors=%23f5f8fa,%23ebeef0,%231d1f20,%23c14c00,%23931a00,%23cd1526,%23aa4900,%238c6c00,%2315761f,%230063c9,%23855ac3,%23931a00) | [Add](https://ray.so/themes?author=Knurl&authorUsername=knurl-theme&version=1&name=Knurl%20Poster%20Dark&appearance=dark&colors=%231d1f20,%23161819,%23e2e4e6,%23c14c00,%23f39784,%23ff5c59,%23fa8c52,%23cca539,%2364bd65,%236eacff,%23bd96ff,%23f39784) |
 | Brass | [Add](https://ray.so/themes?author=Knurl&authorUsername=knurl-theme&version=1&name=Knurl%20Brass%20Light&appearance=light&colors=%23f5f8fa,%23ebeef0,%231e2123,%239a620a,%23825901,%23cd1526,%23aa4900,%238c6c00,%2315761f,%230063c9,%23855ac3,%23825901) | [Add](https://ray.so/themes?author=Knurl&authorUsername=knurl-theme&version=1&name=Knurl%20Brass%20Dark&appearance=dark&colors=%231e2123,%23171a1c,%23e2e4e6,%239a620a,%23d0ac40,%23ff5c59,%23fa8c52,%23cca539,%2364bd65,%236eacff,%23bd96ff,%23d0ac40) |
@@ -24,9 +24,9 @@ Follow a link, then choose **Add to Raycast**. Custom themes need Raycast Pro.
 
 Raycast can keep one theme for light and another for dark, so add both from a row.
 
-## Siblings
+## Themes
 
-Each sibling's color takes the selection and the loading bar. Text and surfaces are gray.
+Each theme's main color is used for the selection and the loading bar. Text and surfaces are gray.
 
 ## Develop
 

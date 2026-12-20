@@ -74,7 +74,7 @@ for name, accent, mode, colors in variants():
     print(name)
 
 rows = [f"| {accent} | [Add]({modes['light']}) | [Add]({modes['dark']}) |" for accent, modes in links.items()]
-table = "\n".join(["| Sibling | Light | Dark |", "| --- | --- | --- |", *rows])
+table = "\n".join(["| Theme | Light | Dark |", "| --- | --- | --- |", *rows])
 readme = ROOT / "README.md"
 start, end = "<!-- links -->", "<!-- /links -->"
 before, rest = readme.read_text().split(start)
