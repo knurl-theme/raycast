@@ -2,20 +2,20 @@
   "author": "Knurl",
   "authorUsername": "knurl-theme",
   "version": "1",
-  "name": "Knurl Garnet Dark",
+  "name": "Knurl Brass Dark",
   "appearance": "dark",
   "colors": {
-    "background": "#1d1d1f",
-    "backgroundSecondary": "#161617",
-    "text": "#ebebee",
-    "selection": "#cd2b52",
-    "loader": "#ff8393",
+    "background": "#1e2123",
+    "backgroundSecondary": "#171a1c",
+    "text": "#e2e4e6",
+    "selection": "#9a620a",
+    "loader": "#d0ac40",
     "red": "#ff5c59",
     "orange": "#fa8c52",
     "yellow": "#cca539",
     "green": "#64bd65",
     "blue": "#6eacff",
     "purple": "#bd96ff",
-    "magenta": "#f583c7"
+    "magenta": "#d0ac40"
   }
 }
