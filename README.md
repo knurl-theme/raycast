@@ -2,7 +2,12 @@
 
 Mid-century modernism for the working desk. A theme for [Raycast](https://raycast.com), in light and dark.
 
-![Raycast in four themes: Cobalt and Garnet in light, Copper and Malachite in dark](screenshot.png)
+<a href="https://knurl-theme.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="screenshot-dark.png">
+    <img src="screenshot.png" alt="Raycast in Knurl Cobalt">
+  </picture>
+</a>
 
 ## Install
 
