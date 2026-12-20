@@ -459,12 +459,12 @@
           "oklch": "oklch(97.7% 0.004 236.5)"
         },
         "link": {
-          "hex": "#ff917c",
-          "oklch": "oklch(76.9% 0.137 32)"
+          "hex": "#f39784",
+          "oklch": "oklch(76.6% 0.115 32)"
         },
         "link-hover": {
-          "hex": "#ffb5a6",
-          "oklch": "oklch(83.9% 0.089 32)"
+          "hex": "#fcb5a6",
+          "oklch": "oklch(83.6% 0.086 32)"
         },
         "cursor": {
           "hex": "#fb803b",
@@ -495,12 +495,12 @@
           "oklch": "oklch(96.0% 0.021 42.9)"
         },
         "keyword": {
-          "hex": "#ff917c",
-          "oklch": "oklch(76.9% 0.137 32)"
+          "hex": "#f39784",
+          "oklch": "oklch(76.6% 0.115 32)"
         },
         "keyword-soft": {
-          "hex": "#ffc0b3",
-          "oklch": "oklch(86.2% 0.075 32)"
+          "hex": "#fbc1b5",
+          "oklch": "oklch(86.0% 0.069 32)"
         },
         "string": {
           "hex": "#50af57",
