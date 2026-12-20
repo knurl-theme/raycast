@@ -5,17 +5,17 @@
   "name": "Knurl Enamel Light",
   "appearance": "light",
   "colors": {
-    "background": "#f6f8fa",
-    "backgroundSecondary": "#eceef0",
-    "text": "#1a1e23",
-    "selection": "#2d53ca",
-    "loader": "#2447c5",
+    "background": "#ffffff",
+    "backgroundSecondary": "#f5f5f5",
+    "text": "#272727",
+    "selection": "#3f6bec",
+    "loader": "#294ecd",
     "red": "#cd1526",
     "orange": "#aa4900",
     "yellow": "#8c6c00",
     "green": "#15761f",
     "blue": "#0063c9",
     "purple": "#855ac3",
-    "magenta": "#2447c5"
+    "magenta": "#294ecd"
   }
 }

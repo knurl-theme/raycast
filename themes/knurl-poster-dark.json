@@ -5,17 +5,17 @@
   "name": "Knurl Poster Dark",
   "appearance": "dark",
   "colors": {
-    "background": "#1d1f20",
-    "backgroundSecondary": "#161819",
-    "text": "#e2e4e6",
-    "selection": "#c14c00",
-    "loader": "#f39784",
+    "background": "#272727",
+    "backgroundSecondary": "#202020",
+    "text": "#ebebeb",
+    "selection": "#ca5000",
+    "loader": "#ff8f79",
     "red": "#ff5c59",
     "orange": "#fa8c52",
     "yellow": "#cca539",
     "green": "#64bd65",
     "blue": "#6eacff",
     "purple": "#bd96ff",
-    "magenta": "#f39784"
+    "magenta": "#ff8f79"
   }
 }

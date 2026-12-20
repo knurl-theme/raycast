@@ -5,17 +5,17 @@
   "name": "Knurl Brass Dark",
   "appearance": "dark",
   "colors": {
-    "background": "#1e2123",
-    "backgroundSecondary": "#171a1c",
-    "text": "#e2e4e6",
-    "selection": "#9a620a",
-    "loader": "#d0ac40",
+    "background": "#272727",
+    "backgroundSecondary": "#202020",
+    "text": "#ebebeb",
+    "selection": "#a16812",
+    "loader": "#d5a901",
     "red": "#ff5c59",
     "orange": "#fa8c52",
     "yellow": "#cca539",
     "green": "#64bd65",
     "blue": "#6eacff",
     "purple": "#bd96ff",
-    "magenta": "#d0ac40"
+    "magenta": "#d5a901"
   }
 }
