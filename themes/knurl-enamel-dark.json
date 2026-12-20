@@ -5,17 +5,17 @@
   "name": "Knurl Enamel Dark",
   "appearance": "dark",
   "colors": {
-    "background": "#1c1e21",
-    "backgroundSecondary": "#15171a",
-    "text": "#e7e7e7",
-    "selection": "#4f57d5",
-    "loader": "#9da7ff",
+    "background": "#1a1e23",
+    "backgroundSecondary": "#14171b",
+    "text": "#e3e4e6",
+    "selection": "#2d53ca",
+    "loader": "#92aff0",
     "red": "#ff5c59",
     "orange": "#fa8c52",
     "yellow": "#cca539",
     "green": "#64bd65",
     "blue": "#6eacff",
     "purple": "#bd96ff",
-    "magenta": "#9da7ff"
+    "magenta": "#92aff0"
   }
 }

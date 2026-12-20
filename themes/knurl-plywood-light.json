@@ -5,9 +5,9 @@
   "name": "Knurl Plywood Light",
   "appearance": "light",
   "colors": {
-    "background": "#f9f7f5",
-    "backgroundSecondary": "#efedec",
-    "text": "#22201d",
+    "background": "#f5f8fa",
+    "backgroundSecondary": "#ebeef0",
+    "text": "#1e2123",
     "selection": "#9a620a",
     "loader": "#825901",
     "red": "#cd1526",

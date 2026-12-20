@@ -5,17 +5,17 @@
   "name": "Knurl Poster Light",
   "appearance": "light",
   "colors": {
-    "background": "#fefefe",
-    "backgroundSecondary": "#f4f4f4",
-    "text": "#201e1d",
+    "background": "#f5f8fa",
+    "backgroundSecondary": "#ebeef0",
+    "text": "#1d1f20",
     "selection": "#c14c00",
-    "loader": "#a54600",
+    "loader": "#931a00",
     "red": "#cd1526",
     "orange": "#aa4900",
     "yellow": "#8c6c00",
     "green": "#15761f",
     "blue": "#0063c9",
     "purple": "#855ac3",
-    "magenta": "#992300"
+    "magenta": "#931a00"
   }
 }
