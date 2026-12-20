@@ -552,7 +552,7 @@
         }
       }
     },
-    "plywood": {
+    "brass": {
       "light": {
         "gray-16": {
           "hex": "#0f1112",
@@ -1412,7 +1412,7 @@
         }
       }
     },
-    "gouache": {
+    "patina": {
       "light": {
         "gray-16": {
           "hex": "#0e1211",
