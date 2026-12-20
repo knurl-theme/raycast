@@ -1,0 +1,14 @@
+{
+	"background": "{background}",
+	"backgroundSecondary": "{background-secondary}",
+	"text": "{text}",
+	"selection": "{fill}",
+	"loader": "{link}",
+	"red": "{red}",
+	"orange": "{orange}",
+	"yellow": "{yellow}",
+	"green": "{green}",
+	"blue": "{blue}",
+	"purple": "{purple}",
+	"magenta": "{pink}"
+}

@@ -1,0 +1,12 @@
+{
+	"light": {
+		"background": "gray-100",
+		"background-secondary": "gray-97",
+		"text": "gray-23"
+	},
+	"dark": {
+		"background": "gray-23",
+		"background-secondary": "gray-20",
+		"text": "gray-94"
+	}
+}

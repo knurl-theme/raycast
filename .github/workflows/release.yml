@@ -1,0 +1,20 @@
+# Rebuilds from the Knurl palette every hour and on every push, and releases when something changed.
+name: Release
+on:
+  push:
+    branches: [main]
+  schedule:
+    - cron: "57 * * * *"
+  workflow_dispatch:
+
+concurrency: release
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  theme:
+    uses: knurl-theme/palette/.github/workflows/theme.yml@main
+    with:
+      published: "themes README.md LICENSE"
