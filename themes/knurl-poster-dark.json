@@ -9,13 +9,13 @@
     "backgroundSecondary": "#161819",
     "text": "#e2e4e6",
     "selection": "#c14c00",
-    "loader": "#e79f75",
+    "loader": "#ff917c",
     "red": "#ff5c59",
     "orange": "#fa8c52",
     "yellow": "#cca539",
     "green": "#64bd65",
     "blue": "#6eacff",
     "purple": "#bd96ff",
-    "magenta": "#e79f75"
+    "magenta": "#ff917c"
   }
 }

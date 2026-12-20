@@ -459,12 +459,12 @@
           "oklch": "oklch(97.7% 0.004 236.5)"
         },
         "link": {
-          "hex": "#e79f75",
-          "oklch": "oklch(76.3% 0.103 50.9)"
+          "hex": "#ff917c",
+          "oklch": "oklch(76.9% 0.137 32)"
         },
         "link-hover": {
-          "hex": "#f2ba9b",
-          "oklch": "oklch(83.3% 0.077 50.9)"
+          "hex": "#ffb5a6",
+          "oklch": "oklch(83.9% 0.089 32)"
         },
         "cursor": {
           "hex": "#fb803b",
@@ -495,12 +495,12 @@
           "oklch": "oklch(96.0% 0.021 42.9)"
         },
         "keyword": {
-          "hex": "#e79f75",
-          "oklch": "oklch(76.3% 0.103 50.9)"
+          "hex": "#ff917c",
+          "oklch": "oklch(76.9% 0.137 32)"
         },
         "keyword-soft": {
-          "hex": "#f2c6ac",
-          "oklch": "oklch(85.8% 0.062 50.9)"
+          "hex": "#ffc0b3",
+          "oklch": "oklch(86.2% 0.075 32)"
         },
         "string": {
           "hex": "#50af57",
@@ -889,12 +889,12 @@
           "oklch": "oklch(97.7% 0.004 236.5)"
         },
         "link": {
-          "hex": "#d5a95c",
-          "oklch": "oklch(75.9% 0.108 79.7)"
+          "hex": "#d0ac40",
+          "oklch": "oklch(75.7% 0.130 90)"
         },
         "link-hover": {
-          "hex": "#e3c28b",
-          "oklch": "oklch(82.9% 0.081 79.7)"
+          "hex": "#dfc47b",
+          "oklch": "oklch(82.7% 0.098 90)"
         },
         "cursor": {
           "hex": "#fd823d",
@@ -925,12 +925,12 @@
           "oklch": "oklch(96.0% 0.022 81.6)"
         },
         "keyword": {
-          "hex": "#d5a95c",
-          "oklch": "oklch(75.9% 0.108 79.7)"
+          "hex": "#d0ac40",
+          "oklch": "oklch(75.7% 0.130 90)"
         },
         "keyword-soft": {
-          "hex": "#e6cca0",
-          "oklch": "oklch(85.6% 0.065 79.7)"
+          "hex": "#e3ce95",
+          "oklch": "oklch(85.6% 0.078 90)"
         },
         "string": {
           "hex": "#62ae66",
