@@ -1,0 +1,21 @@
+{
+  "author": "Knurl",
+  "authorUsername": "knurl-theme",
+  "version": "1",
+  "name": "Knurl Gouache Dark",
+  "appearance": "dark",
+  "colors": {
+    "background": "#1d2220",
+    "backgroundSecondary": "#171b19",
+    "text": "#e3e5e5",
+    "selection": "#057567",
+    "loader": "#32c0b9",
+    "red": "#ff5c59",
+    "orange": "#fa8c52",
+    "yellow": "#cca539",
+    "green": "#64bd65",
+    "blue": "#6eacff",
+    "purple": "#bd96ff",
+    "magenta": "#f583c7"
+  }
+}

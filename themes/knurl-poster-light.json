@@ -1,0 +1,21 @@
+{
+  "author": "Knurl",
+  "authorUsername": "knurl-theme",
+  "version": "1",
+  "name": "Knurl Poster Light",
+  "appearance": "light",
+  "colors": {
+    "background": "#fefefe",
+    "backgroundSecondary": "#f4f4f4",
+    "text": "#201e1d",
+    "selection": "#c14c00",
+    "loader": "#a54600",
+    "red": "#cd1526",
+    "orange": "#aa4900",
+    "yellow": "#8c6c00",
+    "green": "#15761f",
+    "blue": "#0063c9",
+    "purple": "#855ac3",
+    "magenta": "#b5488c"
+  }
+}

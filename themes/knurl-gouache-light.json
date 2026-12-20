@@ -1,0 +1,21 @@
+{
+  "author": "Knurl",
+  "authorUsername": "knurl-theme",
+  "version": "1",
+  "name": "Knurl Gouache Light",
+  "appearance": "light",
+  "colors": {
+    "background": "#f6f8f8",
+    "backgroundSecondary": "#eceeee",
+    "text": "#1d2220",
+    "selection": "#057567",
+    "loader": "#006965",
+    "red": "#cd1526",
+    "orange": "#aa4900",
+    "yellow": "#8c6c00",
+    "green": "#15761f",
+    "blue": "#0063c9",
+    "purple": "#855ac3",
+    "magenta": "#b5488c"
+  }
+}

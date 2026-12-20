@@ -1,0 +1,21 @@
+{
+  "author": "Knurl",
+  "authorUsername": "knurl-theme",
+  "version": "1",
+  "name": "Knurl Enamel Dark",
+  "appearance": "dark",
+  "colors": {
+    "background": "#1b1e24",
+    "backgroundSecondary": "#14171c",
+    "text": "#e7e7e7",
+    "selection": "#4f57d5",
+    "loader": "#9da7ff",
+    "red": "#ff5c59",
+    "orange": "#fa8c52",
+    "yellow": "#cca539",
+    "green": "#64bd65",
+    "blue": "#6eacff",
+    "purple": "#bd96ff",
+    "magenta": "#f583c7"
+  }
+}

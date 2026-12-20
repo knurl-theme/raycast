@@ -1,0 +1,21 @@
+{
+  "author": "Knurl",
+  "authorUsername": "knurl-theme",
+  "version": "1",
+  "name": "Knurl Enamel Light",
+  "appearance": "light",
+  "colors": {
+    "background": "#fbfbfb",
+    "backgroundSecondary": "#f1f1f1",
+    "text": "#1b1e24",
+    "selection": "#4f57d5",
+    "loader": "#4143c7",
+    "red": "#cd1526",
+    "orange": "#aa4900",
+    "yellow": "#8c6c00",
+    "green": "#15761f",
+    "blue": "#0063c9",
+    "purple": "#855ac3",
+    "magenta": "#b5488c"
+  }
+}

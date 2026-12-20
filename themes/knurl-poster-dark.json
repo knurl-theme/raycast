@@ -1,0 +1,21 @@
+{
+  "author": "Knurl",
+  "authorUsername": "knurl-theme",
+  "version": "1",
+  "name": "Knurl Poster Dark",
+  "appearance": "dark",
+  "colors": {
+    "background": "#201e1d",
+    "backgroundSecondary": "#191716",
+    "text": "#eaeaea",
+    "selection": "#c14c00",
+    "loader": "#ff9464",
+    "red": "#ff5c59",
+    "orange": "#fa8c52",
+    "yellow": "#cca539",
+    "green": "#64bd65",
+    "blue": "#6eacff",
+    "purple": "#bd96ff",
+    "magenta": "#f583c7"
+  }
+}

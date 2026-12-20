@@ -1,0 +1,21 @@
+{
+  "author": "Knurl",
+  "authorUsername": "knurl-theme",
+  "version": "1",
+  "name": "Knurl Plywood Dark",
+  "appearance": "dark",
+  "colors": {
+    "background": "#22201d",
+    "backgroundSecondary": "#1b1916",
+    "text": "#e5e4e2",
+    "selection": "#9a620a",
+    "loader": "#ffbd4b",
+    "red": "#ff5c59",
+    "orange": "#fa8c52",
+    "yellow": "#cca539",
+    "green": "#64bd65",
+    "blue": "#6eacff",
+    "purple": "#bd96ff",
+    "magenta": "#f583c7"
+  }
+}
