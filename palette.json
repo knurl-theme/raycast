@@ -289,12 +289,12 @@
           "oklch": "oklch(43.0% 0.107 32.9)"
         },
         "string": {
-          "hex": "#00731b",
-          "oklch": "oklch(48.4% 0.153 144.9)"
+          "hex": "#1c5fc4",
+          "oklch": "oklch(50.5% 0.171 259.1)"
         },
         "string-soft": {
-          "hex": "#245728",
-          "oklch": "oklch(41.0% 0.094 144.9)"
+          "hex": "#284c84",
+          "oklch": "oklch(42.0% 0.103 259.1)"
         },
         "number": {
           "hex": "#ac3373",
@@ -321,20 +321,20 @@
           "oklch": "oklch(41.0% 0.074 182)"
         },
         "function": {
-          "hex": "#1c5fc4",
-          "oklch": "oklch(50.5% 0.171 259.1)"
-        },
-        "function-soft": {
-          "hex": "#284c84",
-          "oklch": "oklch(42.0% 0.103 259.1)"
-        },
-        "meta": {
           "hex": "#7c48b8",
           "oklch": "oklch(51.8% 0.171 302.2)"
         },
-        "meta-soft": {
+        "function-soft": {
           "hex": "#5a3f7d",
           "oklch": "oklch(42.8% 0.103 302.2)"
+        },
+        "meta": {
+          "hex": "#00731b",
+          "oklch": "oklch(48.4% 0.153 144.9)"
+        },
+        "meta-soft": {
+          "hex": "#245728",
+          "oklch": "oklch(41.0% 0.094 144.9)"
         }
       },
       "dark": {
@@ -503,12 +503,12 @@
           "oklch": "oklch(86.6% 0.073 32)"
         },
         "string": {
-          "hex": "#5eb663",
-          "oklch": "oklch(70.1% 0.145 145)"
+          "hex": "#6ba4fd",
+          "oklch": "oklch(71.8% 0.144 259.3)"
         },
         "string-soft": {
-          "hex": "#aaddaa",
-          "oklch": "oklch(84.8% 0.087 145)"
+          "hex": "#b6d2ff",
+          "oklch": "oklch(85.8% 0.069 259.3)"
         },
         "number": {
           "hex": "#ed81b3",
@@ -535,20 +535,20 @@
           "oklch": "oklch(84.8% 0.087 182)"
         },
         "function": {
-          "hex": "#6ba4fd",
-          "oklch": "oklch(71.8% 0.144 259.3)"
-        },
-        "function-soft": {
-          "hex": "#b6d2ff",
-          "oklch": "oklch(85.8% 0.069 259.3)"
-        },
-        "meta": {
           "hex": "#b991f3",
           "oklch": "oklch(73.2% 0.143 301.9)"
         },
-        "meta-soft": {
+        "function-soft": {
           "hex": "#dcc7ff",
           "oklch": "oklch(86.6% 0.079 301.9)"
+        },
+        "meta": {
+          "hex": "#5eb663",
+          "oklch": "oklch(70.1% 0.145 145)"
+        },
+        "meta-soft": {
+          "hex": "#aaddaa",
+          "oklch": "oklch(84.8% 0.087 145)"
         }
       }
     },
