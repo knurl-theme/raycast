@@ -2,12 +2,9 @@
 
 Mid-century modernism for the working desk. A theme for [Raycast](https://raycast.com), in light and dark.
 
-<a href="https://knurl-theme.github.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/screenshots/poster-dark.webp">
-    <img src="docs/screenshots/poster-light.webp" alt="Raycast in Knurl Poster">
-  </picture>
-</a>
+[![Raycast in Knurl Poster, light and dark](https://knurl-theme.github.io/raycast/readme.webp)](https://knurl-theme.github.io/#raycast)
+
+[See all four themes](https://knurl-theme.github.io/#raycast)
 
 ## Install
 
